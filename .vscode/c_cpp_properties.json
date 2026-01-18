@@ -1,0 +1,20 @@
+{
+  "configurations": [
+    {
+      "name": "Mac",
+      "compilerPath": "/usr/bin/clang++",
+      "cppStandard": "c++17",
+      "cStandard": "c17",
+      "intelliSenseMode": "macos-clang-x64",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/src",
+        "/opt/homebrew/include",
+        "/opt/homebrew/include/pqxx",
+        "/usr/local/include",
+        "${workspaceFolder}/**"
+      ]
+    }
+  ],
+  "version": 4
+}
